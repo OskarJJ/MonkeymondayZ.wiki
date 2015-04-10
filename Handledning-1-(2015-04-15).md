@@ -1,18 +1,19 @@
-Idén: konceptet pokemon med interaktion.
-Rangordning:
+# Idén: konceptet pokemon med interaktion.
+## Rangordning:
 * Rörelse
-  * Lokalisering
-  * Karta
-  * Ljud
-  * Startskärm
-  * “Startapa”, LVL-system
-  * Grafik
+ * Lokalisering
+ * Karta
+ * Ljud
+ * Startskärm
+ * “Startapa”, LVL-system
+ * Grafik
 * Fighting
-  * Att man kan slåss
-  * Hur man slåss
+ * Att man kan slåss
+ * Hur man slåss
 * Fånga
-  * Kasta bollen, Accelo, Vibration, Balans, Ljud
+ * Kasta bollen, Accelo, Vibration, Balans, Ljud
 
+## Tankar
 Hints, ljud
 Kamera interaktion, augmentet reality osv
 Grafik
@@ -30,7 +31,7 @@ Fiskespöt
 Inventory
 Röststyrining, “I Choose you”
 
-
+### Uppgift 1
 Navigering -> GPS, Karta, Google maps/ Open Street, Terräng typ
 Startskärm -> Knappar, "Grafik"
 Accelerometer -> Funktionen
