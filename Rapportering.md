@@ -1,5 +1,5 @@
 ## Rapport
-### 10/04
+### Fredag, 10/04
 Vi har skapat 4 activity-vyer, 
 Main, GPS, ACCEL och Light. 
 Main är en startvy som möjliggör navigering till de övriga.
