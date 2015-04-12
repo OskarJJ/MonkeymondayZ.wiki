@@ -5,4 +5,5 @@ Main, GPS, ACCEL och Light.
 Main är en startvy som möjliggör navigering till de övriga.
 De tre övriga vyerna skriver ut sina sensorers värde på skärmen. En enkel startimplementation i linje med veckansuppgift.
 
-###
+### Lördag, 11/4
+Lagt in en karta från Google Maps som visar nuvarande position på en karta. Kartan kommer förmodligen att försvinna lite senare, och har rekat hur färgkod skall kunna läsas av på detaljnivå.
