@@ -3,7 +3,7 @@
 * Rörelse
  * Lokalisering
  * Karta
- * Ljud (Ljud)
+ * Ljud
  * Startskärm
  * “Startapa”, LVL-system
  * Grafik
