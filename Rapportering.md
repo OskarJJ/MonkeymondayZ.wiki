@@ -20,5 +20,5 @@ Till nästa gång:
 ### 22 Apr
 I syfte att minska skärmberoendet i applikationen fattade vi beslut om att plocka bort den "aktiva" delen av letandet efter en Monkeymon - vilket blev ett ganska naturligt steg efter att vi tog bort den visuella kartan. Istället skall man få en notifikation om när man kan slåss mot en apa.
 
-** Kodmässigt **
+**Kodmässigt**
 Lagt till layout och bilder för notifikationen och har klurat ut hur en notifikation skapas i telefonen.
