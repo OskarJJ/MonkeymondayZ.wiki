@@ -20,5 +20,25 @@ Till nästa gång:
 ### 22 Apr
 I syfte att minska skärmberoendet i applikationen fattade vi beslut om att plocka bort den "aktiva" delen av letandet efter en Monkeymon - vilket blev ett ganska naturligt steg efter att vi tog bort den visuella kartan. Istället skall man få en notifikation om när man kan slåss mot en apa.
 
-**Kodmässigt**
-Lagt till layout och bilder för notifikationen och har klurat ut hur en notifikation skapas i telefonen.
+**Kodmässigt**: Lagt till layout och bilder för notifikationen och har klurat ut hur en notifikation skapas i telefonen.
+
+### Apr 23
+**Kodmässigt**:
+* Skapade en Monkey.class som håller koll på en enskild apas statistik och information.
+* Startaktiviteten innehåller nu endast ett ***MonkeyDex** som visar vilka apor man har fångat tidigare. Applikationen sparar dock inga nya apor just nu.
+* Skapat en bakgrundstjänst som kontrollerar nuvarande position och räknar ut vilken typ av terräng man befinner sig på och slumpar fram vilken aptyp man skall möta.
+
+### Apr 24
+**Kodmässigt**: Lagt till lite ColorFilter på apornas bilder för att minska mängden grafik som behöver användas.
+
+### Apr 27
+**Kodmässigt**:
+* Lagt till en beskrivande text på startaktiviteten för att minska förvirringen hos användaren när applikationen inte verkar göra något.
+* Apan kan nu bli skadad i slagsmål.
+
+### Maj 13
+* Ordnat till flödet ordentligt och tagit bort överflödig grafik och testklasser.
+* Lagt till animationer som beskriver rörelsemönster som kan genomföras.
+* Implementerat samtliga steg i hitta-slå-fånga flödet, med hjälp av bl.a. proximitetssensorn och accelerometern för de två sistnämnda stegen.
+* Lite småfix i grafiken för att ge en mer konsekvent upplevelse.
+* Letat lite ljud att använda.
