@@ -35,6 +35,7 @@ I syfte att minska skärmberoendet i applikationen fattade vi beslut om att ploc
 **Kodmässigt**:
 * Lagt till en beskrivande text på startaktiviteten för att minska förvirringen hos användaren när applikationen inte verkar göra något.
 * Apan kan nu bli skadad i slagsmål.
+* Under FightActivity kan man nu testa flödet genom att klicka på den stora apan i mitten för att komma vidare till LightActivity. Man kan även se hur apans healthbar påverkas av att trycka på bilden. Är "bara" att implementera annat sätt att skada apan för att komma vidare, ex med den delen som är gjord i Accelerometer-aktiviteten.
 
 ### Maj 13
 * Ordnat till flödet ordentligt och tagit bort överflödig grafik och testklasser.
