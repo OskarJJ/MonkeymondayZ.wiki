@@ -43,3 +43,12 @@ I syfte att minska skärmberoendet i applikationen fattade vi beslut om att ploc
 * Implementerat samtliga steg i hitta-slå-fånga flödet, med hjälp av bl.a. proximitetssensorn och accelerometern för de två sistnämnda stegen.
 * Lite småfix i grafiken för att ge en mer konsekvent upplevelse.
 * Letat lite ljud att använda.
+
+### Maj 16
+* Lagt in ljud för feedback vid fånga-momentet för att minska mängden skärmberoende.
+* Ordnat bildanimeringarna i enlighet med användartesterna. Snabbare & tydligare animering på "slåss" och längre uppehåll på "fånga".
+
+### Maj 17
+* Lagt in tydligare text över healthbar i enlighet med användartesterna.
+* Lagt in en "do not show again"-ruta i första popupmeddelandet.
+* Tweakat delay mellan kontroller om apan blir fångad eller ej för att få en tydligare audiovisuell och taktil feedback.
